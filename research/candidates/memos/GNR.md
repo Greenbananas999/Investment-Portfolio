@@ -42,7 +42,7 @@ Strong-dollar months (broad index up 2% or more): average -6.1% vs GLD -2.3% (24
 | grinold_kroner | 5.7% | yes |
 | capm | 9.1% | yes |
 | historical | 5.0% | no |
-| monte_carlo_median | 7.6% | no |
+| monte_carlo_median | 7.5% | no |
 | monte_carlo_historical_median | 5.2% | no |
 
 Consensus 7.4%; Monte Carlo 5-95 range -3.7% to 19.9%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.

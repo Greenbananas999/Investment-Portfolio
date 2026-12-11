@@ -1,0 +1,1 @@
+TB3MS 2026-10 = 4.05 and 2026-11 = 4.12 typed in from https://fred.stlouisfed.org/series/tb3ms (read 2026-12-11; FRED is blocked for the fetch script from the cloud and the universe fetch does not pull TB3MS). The Dec 11 --refresh had replaced US_3M with the OECD 3-month interbank series; the FRED TB3MS history was restored from main.

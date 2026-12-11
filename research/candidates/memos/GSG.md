@@ -39,12 +39,12 @@ Strong-dollar months (broad index up 2% or more): average -5.7% vs GLD -2.3% (30
 ## Forward 7-year view (USD, annual)
 | Method | Value | In consensus |
 |---|---|---|
-| collateral_roll_spot | 4.6% | yes |
+| collateral_roll_spot | 4.5% | yes |
 | historical_real_plus_breakeven | -2.6% | yes |
 | monte_carlo_median | 1.8% | no |
 | monte_carlo_historical_median | -1.4% | no |
 
-Consensus 1.0%; Monte Carlo 5-95 range -17.1% to 20.0%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.
+Consensus 1.0%; Monte Carlo 5-95 range -17.1% to 19.9%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.
 
 ## Technicals
 Signals T1-T5 were tested on this long list; none was kept (OOS IR not above zero with t above 1), so no technical signal is used for GSG.

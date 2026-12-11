@@ -24,7 +24,7 @@ local carry (high local yields), local rates, and above all the currency: the FX
 | Deflated Sharpe (N=20) | 0.06 | 0.01 |
 | Months | 89 | 107 |
 
-Currency, OOS a year: local 3.4%, FX -2.6%, USD 0.7%, hedged 0.7% (hedge cost 2.7%, BRL left out of the hedge for lack of a 3-month rate); FX share of USD variance 0.73. With LEMB's GBI-EM weights instead: FX -3.5%, hedged 2.4%.
+Currency, OOS a year: local 3.4%, FX -2.6%, USD 0.7%, hedged 0.5% (hedge cost 2.8%, BRL left out of the hedge for lack of a 3-month rate); FX share of USD variance 0.73. With LEMB's GBI-EM weights instead: FX -3.5%, hedged 2.2%.
 
 Country cross-check: an equal-weight basket of 10y constant-maturity bonds in MX, ZA, ID, IN, PL, HU, CZ, CL, CO returned 3.3% a year in USD over 2010-08 to 2026-11 against EMLC's 0.8% (correlation 0.91; OOS 2.9% vs 0.7%). The model has no fees and a longer duration.
 
@@ -47,16 +47,16 @@ Debt/GDP and current account are not in the repo data and were not checked. Gulf
 
 ## Forward view (7 years, USD)
 
-Yield 6.42% (em_bond_inputs.csv ytm; yield to worst and effective duration from VanEck UCITS fact sheet 2026-08-31 (via search snippet, not US page)) minus fee 0.30% minus expected credit loss 0.30% (rating mix: S&P sovereign ratings of the basket countries (em_bonds_countries.csv, retrieved 2026-11-07), basket-weighted; recovery 49%), minus expected FX depreciation 1.40% (PPP 1.09%, UIP 1.64%); duration 5.1y (em_bond_inputs.csv (2026-08-31)).
+Yield 6.42% (em_bond_inputs.csv ytm; yield to worst and effective duration from VanEck UCITS fact sheet 2026-08-31 (via search snippet, not US page)) minus fee 0.30% minus expected credit loss 0.30% (rating mix: S&P sovereign ratings of the basket countries (em_bonds_countries.csv, retrieved 2026-11-07), basket-weighted; recovery 49%), minus expected FX depreciation 1.43% (PPP 1.09%, UIP 1.70%); duration 5.1y (em_bond_inputs.csv (2026-08-31)).
 
 | Scenario | Exit yield | Net USD a year |
 |---|---|---|
 | yields unchanged | 6.42% | 4.5% |
 | halfway to fair | 5.62% | 4.7% |
 | yields up 200bp | 8.42% | 4.1% |
-| yields down 200bp | 4.42% | 5.1% |
+| yields down 200bp | 4.42% | 5.0% |
 
-Yield-based (halfway to fair) 4.7%; Monte Carlo median 4.8%; **consensus 4.8%**, 5-95% range -1.4% to 11.1%. The credit-loss, rating-mix and FX inputs are judgement. The yield is a portfolio yield to worst, gross of fees, so the expense ratio (0.30%) is subtracted.
+Yield-based (halfway to fair) 4.7%; Monte Carlo median 4.8%; **consensus 4.7%**, 5-95% range -1.5% to 11.0%. The credit-loss, rating-mix and FX inputs are judgement. The yield is a portfolio yield to worst, gross of fees, so the expense ratio (0.30%) is subtracted.
 
 ## Stress (USD total return; benchmark in brackets)
 
@@ -77,5 +77,5 @@ Rank 7 of 8 unhedged. OOS Sharpe -0.10; the currency basket cost about 2.3%/yr s
 > **How to explain this pick**
 >
 > EMLC is a local-currency government emerging-market bond fund; from 2018 to Oct 2026 it returned 0.7% a year with a worst fall of -26%, versus 1.0% a year in 2010-2017.
-> Its bonds earned about 3.4% a year in local currency since 2018, but the currencies changed the result by -2.6% a year, and hedging them would have cost about 2.7% a year.
-> Our forward estimate for the next 7 years is about 4.8% a year in dollars (5-95% range -1% to 11%), built from today's yield less fees and expected defaults.
+> Its bonds earned about 3.4% a year in local currency since 2018, but the currencies changed the result by -2.6% a year, and hedging them would have cost about 2.8% a year.
+> Our forward estimate for the next 7 years is about 4.7% a year in dollars (5-95% range -1% to 11%), built from today's yield less fees and expected defaults.

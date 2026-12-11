@@ -11,10 +11,10 @@
   "local_return": 0.034125050352624475,
   "fx_return": -0.0258950939878978,
   "usd_return": 0.007346284978503537,
-  "hedged_return": 0.006733340074995375,
-  "hedge_cost": 0.026810868685244287,
+  "hedged_return": 0.005280142312176661,
+  "hedge_cost": 0.02825193700517311,
   "fx_vol_share": 0.7277499041073403,
-  "hedged_minus_unhedged": -0.0006129449035081613,
+  "hedged_minus_unhedged": -0.0020661426663268756,
   "basket": {
    "MXN": 0.1,
    "BRL": 0.1,
@@ -36,8 +36,8 @@
    "local_return": 0.04354462319865182,
    "fx_return": -0.03468786807524704,
    "usd_return": 0.007346284978503537,
-   "hedged_return": 0.023658106570107362,
-   "hedge_cost": 0.019220227105051862,
+   "hedged_return": 0.022180478273573057,
+   "hedge_cost": 0.02066194491743136,
    "fx_vol_share": 0.5207547995799664,
    "basket": {
     "MXN": 0.0822,
@@ -744,14 +744,14 @@
    "capm": null,
    "dcf": null,
    "grinold_kroner": null,
-   "yield": 0.04731410100822653,
-   "monte_carlo_median": 0.04793554837680858
+   "yield": 0.04699822256257691,
+   "monte_carlo_median": 0.04761948249758374
   },
-  "consensus_usd": 0.04762482469251755,
-  "consensus_local": 0.06250369984725362,
+  "consensus_usd": 0.047308852530080325,
+  "consensus_local": 0.06250369984725473,
   "range_5_95": [
-   -0.014364371852853863,
-   0.11064550699627844
+   -0.01466164756975088,
+   0.11031052728381474
   ],
   "yield_inputs": {
    "yield": 0.0642,
@@ -772,19 +772,19 @@
    "recovery_source": "Moody's average sovereign recovery 1983-2013, 49%, as quoted in a 2015 J.P. Morgan note reproduced at https://forums.investireoggi.it/threads/venezuela-e-petroleos-de-venezuela-cap-1.78893/page-4550 (secondary, accessed 2026-11-07); bimodal, 20-40% or above 60%",
    "fair_yield": 0.04814321808938868,
    "fair_yield_rule": "fund yield + (basket fair 10y 6.08% - basket 10y today 7.68%); fair = (1 + 2010-2017 average real 10y yield) x (1 + expected inflation) - 1",
-   "fx_expected_depreciation": 0.01400359844099835,
+   "fx_expected_depreciation": 0.014300982970091136,
    "fx_view": {
-    "expected_depreciation": 0.01400359844099835,
+    "expected_depreciation": 0.014300982970091136,
     "ppp": 0.010881931428742032,
-    "uip": 0.016365267105634157,
+    "uip": 0.017026121614729234,
     "by_currency": {
      "MXN": {
       "weight": 0.1,
       "inflation": 0.0380957950037393,
       "rate_3m": 0.0663,
       "ppp_depreciation": 0.012615208602874795,
-      "uip_depreciation": 0.02288286598518241,
-      "expected_depreciation": 0.017749037294028602
+      "uip_depreciation": 0.02353934164869187,
+      "expected_depreciation": 0.018077275125783332
      },
      "BRL": {
       "weight": 0.1,
@@ -799,68 +799,68 @@
       "inflation": 0.0320550474112603,
       "rate_3m": 0.0719,
       "ppp_depreciation": 0.006835921619642971,
-      "uip_depreciation": 0.027987685418415897,
-      "expected_depreciation": 0.017411803519029434
+      "uip_depreciation": 0.028640731411512466,
+      "expected_depreciation": 0.017738326515577718
      },
      "INR": {
       "weight": 0.1,
       "inflation": 0.0239884954182294,
       "rate_3m": 0.0588,
       "ppp_depreciation": -0.0009878085411079152,
-      "uip_depreciation": 0.015961465810351294,
-      "expected_depreciation": 0.0074868286346216895
+      "uip_depreciation": 0.016622591613147053,
+      "expected_depreciation": 0.007817391536019569
      },
      "IDR": {
       "weight": 0.1,
       "inflation": 0.0191333443295079,
       "rate_3m": 0.0546,
       "ppp_depreciation": -0.005756514300247595,
-      "uip_depreciation": 0.012042480561350266,
-      "expected_depreciation": 0.0031429831305513356
+      "uip_depreciation": 0.01270623933244841,
+      "expected_depreciation": 0.0034748625161004076
      },
      "PLN": {
       "weight": 0.1,
       "inflation": 0.0381419531520146,
       "rate_3m": 0.039,
       "ppp_depreciation": 0.012659109972497529,
-      "uip_depreciation": -0.00279114533205016,
-      "expected_depreciation": 0.004933982320223684
+      "uip_depreciation": -0.0021174205967275928,
+      "expected_depreciation": 0.005270844687884968
      },
      "HUF": {
       "weight": 0.1,
       "inflation": 0.044119844590556595,
       "rate_3m": 0.052946,
       "ppp_depreciation": 0.01831192529249781,
-      "uip_depreciation": 0.010490566467796003,
-      "expected_depreciation": 0.014401245880146907
+      "uip_depreciation": 0.011155367891610757,
+      "expected_depreciation": 0.014733646592054284
      },
      "CZK": {
       "weight": 0.1,
       "inflation": 0.0245996367838864,
       "rate_3m": 0.04070625,
       "ppp_depreciation": -0.0003907508862390774,
-      "uip_depreciation": -0.0011470575870953237,
-      "expected_depreciation": -0.0007689042366672005
+      "uip_depreciation": -0.0004744374313117028,
+      "expected_depreciation": -0.0004325941587753901
      },
      "CLP": {
       "weight": 0.1,
       "inflation": 0.0421294031801535,
       "rate_3m": 0.0467,
       "ppp_depreciation": 0.016436925326050456,
-      "uip_depreciation": 0.0045858412152478545,
-      "expected_depreciation": 0.010511383270649155
+      "uip_depreciation": 0.005254609725804937,
+      "expected_depreciation": 0.010845767525927696
      },
      "COP": {
       "weight": 0.1,
       "inflation": 0.05142229119462009,
       "rate_3m": 0.1052,
       "ppp_depreciation": 0.025130046619612045,
-      "uip_depreciation": 0.057274701411509144,
-      "expected_depreciation": 0.041202374015560594
+      "uip_depreciation": 0.057908070937386924,
+      "expected_depreciation": 0.041519058778499485
      }
     },
     "us_inflation": 0.025,
-    "us_rate_3m": 0.04190000000000001
+    "us_rate_3m": 0.0412
    },
    "yield_is_net_of_fees": false,
    "fee_deducted": 0.003,
@@ -871,32 +871,32 @@
     "exit_yield": 0.0642,
     "gross_local": 0.06612318270309725,
     "net_local": 0.060143058830368294,
-    "net_usd": 0.04529724114449607
+    "net_usd": 0.04498197100017487
    },
    "halfway_to_fair": {
     "exit_yield": 0.056171609044694336,
     "gross_local": 0.06816868698743495,
     "net_local": 0.06218856311470599,
-    "net_usd": 0.04731410100822653
+    "net_usd": 0.04699822256257691
    },
    "yields_up_200bp": {
     "exit_yield": 0.0842,
     "gross_local": 0.06169545379548813,
     "net_local": 0.055715329922759176,
-    "net_usd": 0.040931516374514754
+    "net_usd": 0.04061756296826968
    },
    "yields_down_200bp": {
     "exit_yield": 0.04419999999999999,
     "gross_local": 0.0715243896187232,
     "net_local": 0.06554426574599424,
-    "net_usd": 0.050622811727378814
+    "net_usd": 0.05030593534768246
    }
   },
   "monte_carlo": {
-   "median": 0.04793554837680858,
-   "p5": -0.014364371852853863,
-   "p95": 0.11064550699627844,
-   "prob_loss_7y": 0.10515,
+   "median": 0.04761948249758374,
+   "p5": -0.01466164756975088,
+   "p95": 0.11031052728381474,
+   "prob_loss_7y": 0.1064,
    "paths": 20000,
    "block_months": 6,
    "history": "2010-08-31 to 2026-11-30",
@@ -1059,7 +1059,7 @@
  "reproduce": "python -m research.candidates.em_bonds --ticker EMLC --write",
  "explain": [
   "EMLC is a local-currency government emerging-market bond fund; from 2018 to Oct 2026 it returned 0.7% a year with a worst fall of -26%, versus 1.0% a year in 2010-2017.",
-  "Its bonds earned about 3.4% a year in local currency since 2018, but the currencies changed the result by -2.6% a year, and hedging them would have cost about 2.7% a year.",
-  "Our forward estimate for the next 7 years is about 4.8% a year in dollars (5-95% range -1% to 11%), built from today's yield less fees and expected defaults."
+  "Its bonds earned about 3.4% a year in local currency since 2018, but the currencies changed the result by -2.6% a year, and hedging them would have cost about 2.8% a year.",
+  "Our forward estimate for the next 7 years is about 4.7% a year in dollars (5-95% range -1% to 11%), built from today's yield less fees and expected defaults."
  ]
 }

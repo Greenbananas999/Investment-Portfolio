@@ -45,7 +45,7 @@ Strong-dollar months (broad index up 2% or more): average -5.8% vs GLD -2.3% (30
 | monte_carlo_median | 7.8% | no |
 | monte_carlo_historical_median | 5.2% | no |
 
-Consensus 7.3%; Monte Carlo 5-95 range -4.5% to 18.6%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.
+Consensus 7.3%; Monte Carlo 5-95 range -4.5% to 18.5%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.
 
 ## Technicals
 Signals T1-T5 were tested on this long list; none was kept (OOS IR not above zero with t above 1), so no technical signal is used for IGF.

@@ -73,17 +73,17 @@
     "months": 96,
     "cagr": 0.368513,
     "vol": 0.299125,
-    "sharpe": 1.197596,
-    "sortino": 2.179436,
+    "sharpe": 1.203164,
+    "sortino": 2.192505,
     "max_drawdown": -0.351206,
     "calmar": 1.049278,
     "best_month": 0.215247,
     "worst_month": -0.206991,
     "pct_positive_months": 0.645833,
-    "deflated_sharpe": 0.886259,
-    "beta": 1.18476,
-    "alpha": 0.297491,
-    "t_stat_alpha": 3.895165,
+    "deflated_sharpe": 0.888987,
+    "beta": 1.184624,
+    "alpha": 0.297193,
+    "t_stat_alpha": 3.890299,
     "tracking_error": 0.216581,
     "info_ratio": 1.417234,
     "t_stat_ir": 4.008543,
@@ -121,17 +121,17 @@
     "months": 107,
     "cagr": 0.001243,
     "vol": 0.345091,
-    "sharpe": 0.088097,
-    "sortino": 0.139571,
+    "sharpe": 0.092308,
+    "sortino": 0.146396,
     "max_drawdown": -0.686711,
     "calmar": 0.00181,
     "best_month": 0.396887,
     "worst_month": -0.228228,
     "pct_positive_months": 0.46729,
-    "deflated_sharpe": 0.032908,
-    "beta": 1.263086,
-    "alpha": 0.073941,
-    "t_stat_alpha": 1.074707,
+    "deflated_sharpe": 0.033795,
+    "beta": 1.263282,
+    "alpha": 0.073565,
+    "t_stat_alpha": 1.069395,
     "tracking_error": 0.212293,
     "info_ratio": 0.305546,
     "t_stat_ir": 0.912385,
@@ -169,17 +169,17 @@
     "months": 203,
     "cagr": 0.160693,
     "vol": 0.326331,
-    "sharpe": 0.567598,
-    "sortino": 0.954388,
+    "sharpe": 0.572319,
+    "sortino": 0.963439,
     "max_drawdown": -0.686711,
     "calmar": 0.234004,
     "best_month": 0.396887,
     "worst_month": -0.228228,
     "pct_positive_months": 0.551724,
-    "deflated_sharpe": 0.596755,
-    "beta": 1.244368,
-    "alpha": 0.177877,
-    "t_stat_alpha": 3.457935,
+    "deflated_sharpe": 0.604335,
+    "beta": 1.244461,
+    "alpha": 0.177498,
+    "t_stat_alpha": 3.450563,
     "tracking_error": 0.216641,
     "info_ratio": 0.827852,
     "t_stat_ir": 3.404944,
@@ -284,14 +284,14 @@
     "months": 96,
     "cagr": 0.039935,
     "vol": 0.176308,
-    "sharpe": 0.29044,
-    "sortino": 0.415601,
+    "sharpe": 0.299809,
+    "sortino": 0.429813,
     "max_drawdown": -0.320658,
     "calmar": 0.124542,
     "best_month": 0.129799,
     "worst_month": -0.14329,
     "pct_positive_months": 0.5625,
-    "deflated_sharpe": 0.789166
+    "deflated_sharpe": 0.796433
    },
    "out_of_sample": {
     "start": "2018-01-31",
@@ -299,14 +299,14 @@
     "months": 107,
     "cagr": -0.029528,
     "vol": 0.220264,
-    "sharpe": -0.15692,
-    "sortino": -0.229875,
+    "sharpe": -0.150316,
+    "sortino": -0.220565,
     "max_drawdown": -0.553413,
     "calmar": -0.053356,
     "best_month": 0.266236,
     "worst_month": -0.147235,
     "pct_positive_months": 0.476636,
-    "deflated_sharpe": 0.323375
+    "deflated_sharpe": 0.33021
    }
   }
  },
@@ -860,51 +860,51 @@
  "expected_return_7y": {
   "methods": {
    "capm": 0.084104,
-   "capm_local": 0.106657,
+   "capm_local": 0.105957,
    "dcf": 0.12459,
    "grinold_kroner": 0.103132,
    "yield": null,
-   "monte_carlo_median": 0.10866
+   "monte_carlo_median": 0.108309
   },
   "methods_local": {
-   "capm_local": 0.106657,
+   "capm_local": 0.105957,
    "capm_global": 0.084104,
    "dcf": 0.12459,
    "grinold_kroner": 0.103132
   },
-  "consensus_usd": 0.104895,
-  "consensus_local": 0.104895,
+  "consensus_usd": 0.104545,
+  "consensus_local": 0.104545,
   "consensus_rule": "median of the USD estimates of CAPM local (via PPP), CAPM global, DCF implied return and Grinold-Kroner; the Monte Carlo is then run with its drift scaled to this consensus, so its median is not an independent vote",
   "fx_views": {
    "ppp": 0.0,
-   "uip": 9.6e-05,
+   "uip": 0.000768,
    "trend": -0.000973
   },
   "consensus_usd_by_fx_view": {
-   "ppp": 0.104895,
-   "uip": 0.105001,
-   "trend": 0.103819
+   "ppp": 0.104545,
+   "uip": 0.105393,
+   "trend": 0.103469
   },
   "range_5_95": [
-   -0.098561,
-   0.351845
+   -0.098847,
+   0.351416
   ],
   "monte_carlo": {
    "forward": {
     "annualised": {
-     "5": -0.098561,
-     "25": 0.01906,
-     "50": 0.10866,
-     "75": 0.203714,
-     "95": 0.351845
+     "5": -0.098847,
+     "25": 0.018737,
+     "50": 0.108309,
+     "75": 0.203333,
+     "95": 0.351416
     },
-    "prob_loss_5y": 0.2084,
+    "prob_loss_5y": 0.20915,
     "terminal_100k": {
-     "5": 48367.409349,
-     "25": 114129.747627,
-     "50": 205868.0526,
-     "75": 366153.665327,
-     "95": 825063.618472
+     "5": 48260.26102,
+     "25": 113876.91598,
+     "50": 205411.993072,
+     "75": 365342.525057,
+     "95": 823235.854914
     }
    },
    "historical_median": 0.163997,
@@ -915,16 +915,16 @@
    "beta_global_raw": 0.602109,
    "beta_local": 1.196992,
    "beta_global": 0.733413,
-   "rf_local": 0.0419,
+   "rf_local": 0.0412,
    "crp": 0.0091
   },
   "dcf_detail": {
    "g0": 0.001,
    "g_source": "analyst +1y growth",
    "g_terminal": 0.035,
-   "wacc": 0.106657,
+   "wacc": 0.105957,
    "fcf_conversion": 0.861659,
-   "upside": 0.200864,
+   "upside": 0.210747,
    "mc_implied_return": {
     "5": 0.09637,
     "25": 0.111722,
@@ -932,7 +932,7 @@
     "75": 0.136795,
     "95": 0.158719
    },
-   "terminal_share_of_value": 0.489793,
+   "terminal_share_of_value": 0.493076,
    "base_source": "forward net income x FCF conversion"
   },
   "gk_detail": {
@@ -952,7 +952,7 @@
   "assumption_values": {
    "mature_erp": 0.045,
    "crp": 0.0091,
-   "risk_free_local": 0.0419,
+   "risk_free_local": 0.0412,
    "risk_free_usd": 0.042,
    "inflation_local": 0.025,
    "inflation_usd": 0.025,

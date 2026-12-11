@@ -40,12 +40,12 @@ Strong-dollar months (broad index up 2% or more): average -5.8% vs GLD -2.3% (23
 | Method | Value | In consensus |
 |---|---|---|
 | grinold_kroner | 7.7% | yes |
-| capm | 8.4% | yes |
+| capm | 8.3% | yes |
 | historical | 3.3% | no |
-| monte_carlo_median | 8.2% | no |
+| monte_carlo_median | 8.1% | no |
 | monte_carlo_historical_median | 3.4% | no |
 
-Consensus 8.0%; Monte Carlo 5-95 range -1.4% to 17.7%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.
+Consensus 8.0%; Monte Carlo 5-95 range -1.5% to 17.7%. These are judgement-heavy models; where they disagree by several points the real uncertainty is wider than shown. Formulas, inputs and sources: JSON `expected_return_7y` and `research/candidates/assumptions_other.py`.
 
 ## Technicals
 Signals T1-T5 were tested on this long list; none was kept (OOS IR not above zero with t above 1), so no technical signal is used for VNQI.

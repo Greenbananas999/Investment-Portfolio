@@ -990,20 +990,20 @@
  },
  "expected_return_7y": {
   "methods": {
-   "collateral_roll_spot": 0.045700000000000005,
+   "collateral_roll_spot": 0.045,
    "historical_real_plus_breakeven": -0.02575697072027583,
-   "monte_carlo_median": 0.018084435398663334,
+   "monte_carlo_median": 0.017731623911186656,
    "monte_carlo_historical_median": -0.014015514540973772
   },
   "consensus_methods": [
    "collateral_roll_spot",
    "historical_real_plus_breakeven"
   ],
-  "consensus_usd": 0.009971514639862088,
-  "consensus_local": 0.009971514639862088,
+  "consensus_usd": 0.009621514639862085,
+  "consensus_local": 0.009621514639862085,
   "range_5_95": [
-   -0.17050698503119424,
-   0.19964642956782067
+   -0.1707944412129087,
+   0.19923069878307853
   ],
   "range_5_95_basis": "annualised 7-year return, forward-drift Monte Carlo",
   "inputs": {
@@ -1016,7 +1016,7 @@
     "2026-12-01"
    ],
    "US_3M": [
-    0.04190000000000001,
+    0.0412,
     "2026-11-01"
    ],
    "fund_yield": 0.0,
@@ -1029,7 +1029,7 @@
    }
   },
   "method_notes": {
-   "collateral_roll_spot": "US_3M 4.19% + roll -1.0% (ASSUMED: no spot GSCI series on disk, so roll yield cannot be backed out of realised return) + spot = inflation 2.13% - fee 0.75%. Judgement call. Sanity check: GSG CAGR minus BIL CAGR over its history = -3.60%. Gorton, G. and Rouwenhorst, K.G. (2006) Facts and Fantasies about Commodity Futures, Financial Analysts Journal 62(2) (NBER WP 10595; cited from memory, not re-fetched)",
+   "collateral_roll_spot": "US_3M 4.12% + roll -1.0% (ASSUMED: no spot GSCI series on disk, so roll yield cannot be backed out of realised return) + spot = inflation 2.13% - fee 0.75%. Judgement call. Sanity check: GSG CAGR minus BIL CAGR over its history = -3.60%. Gorton, G. and Rouwenhorst, K.G. (2006) Facts and Fantasies about Commodity Futures, Financial Analysts Journal 62(2) (NBER WP 10595; cited from memory, not re-fetched)",
    "historical_real_plus_breakeven": "history 2006-08-31 to 2026-11-30: nominal -2.19%, real -4.61%",
    "monte_carlo_median": "block bootstrap (6-month blocks, 20,000 paths, seed 622) of the fund's own monthly history, scaled so the geometric mean equals the consensus: the median is close to the consensus by construction (circular); it supplies the 5-95 range and is NOT averaged into the consensus",
    "monte_carlo_historical_median": "same bootstrap with unscaled history ('if the past repeats'); information only"

@@ -835,20 +835,20 @@
  "expected_return_7y": {
   "methods": {
    "grinold_kroner": 0.07650000000000001,
-   "capm": 0.08413626926900564,
+   "capm": 0.08343626926900563,
    "historical": 0.033147750489251226,
-   "monte_carlo_median": 0.08165795891725891,
+   "monte_carlo_median": 0.08130752484281079,
    "monte_carlo_historical_median": 0.03442907346199753
   },
   "consensus_methods": [
    "grinold_kroner",
    "capm"
   ],
-  "consensus_usd": 0.08031813463450282,
-  "consensus_local": 0.08031813463450282,
+  "consensus_usd": 0.07996813463450282,
+  "consensus_local": 0.07996813463450282,
   "range_5_95": [
-   -0.014347215491201387,
-   0.1772418275873911
+   -0.014666545939814106,
+   0.17686042638116767
   ],
   "range_5_95_basis": "annualised 7-year return, forward-drift Monte Carlo",
   "inputs": {
@@ -861,7 +861,7 @@
     "2026-12-01"
    ],
    "US_3M": [
-    0.04190000000000001,
+    0.0412,
     "2026-11-01"
    ],
    "fund_yield": 0.0502,
@@ -876,7 +876,7 @@
   },
   "method_notes": {
    "grinold_kroner": "yield 5.02% (funds.csv) + inflation 2.13% (US_BE10) + real growth 0.5% (judgement); no repricing or dilution. Grinold, R. and Kroner, K. (2002) The Equity Risk Premium, Investment Insights 5(3), Barclays Global Investors (citation confirmed 2026-11-07 via https://en.wikipedia.org/wiki/Grinold_and_Kroner_Model; PDF not retrieved)",
-   "capm": "rf 4.19% (US_3M 2026-11-01) + beta to ACWI 0.94 x ERP 4.5% (research.config.MarketAssumptions.mature_erp)",
+   "capm": "rf 4.12% (US_3M 2026-11-01) + beta to ACWI 0.94 x ERP 4.5% (research.config.MarketAssumptions.mature_erp)",
    "historical": "information only, not in consensus: nominal CAGR 3.31% over 2010-12-31 to 2026-11-30",
    "monte_carlo_median": "block bootstrap (6-month blocks, 20,000 paths, seed 622) of the fund's own monthly history, scaled so the geometric mean equals the consensus: the median is close to the consensus by construction (circular); it supplies the 5-95 range and is NOT averaged into the consensus",
    "monte_carlo_historical_median": "same bootstrap with unscaled history ('if the past repeats'); information only"

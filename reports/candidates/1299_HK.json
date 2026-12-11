@@ -73,17 +73,17 @@
     "months": 86,
     "cagr": 0.172972,
     "vol": 0.207187,
-    "sharpe": 0.861035,
-    "sortino": 1.400605,
+    "sharpe": 0.869075,
+    "sortino": 1.416333,
     "max_drawdown": -0.225558,
     "calmar": 0.766865,
     "best_month": 0.138576,
     "worst_month": -0.184644,
     "pct_positive_months": 0.604651,
-    "deflated_sharpe": 0.575238,
-    "beta": 0.907158,
-    "alpha": 0.134614,
-    "t_stat_alpha": 2.733111,
+    "deflated_sharpe": 0.582926,
+    "beta": 0.907061,
+    "alpha": 0.134773,
+    "t_stat_alpha": 2.735783,
     "tracking_error": 0.1317,
     "info_ratio": 0.988154,
     "t_stat_ir": 2.64535,
@@ -121,17 +121,17 @@
     "months": 107,
     "cagr": 0.033249,
     "vol": 0.277908,
-    "sharpe": 0.149361,
-    "sortino": 0.245026,
+    "sharpe": 0.154604,
+    "sortino": 0.253987,
     "max_drawdown": -0.446439,
     "calmar": 0.074476,
     "best_month": 0.320438,
     "worst_month": -0.173742,
     "pct_positive_months": 0.457944,
-    "deflated_sharpe": 0.047277,
-    "beta": 0.999046,
-    "alpha": 0.075993,
-    "t_stat_alpha": 1.323273,
+    "deflated_sharpe": 0.048763,
+    "beta": 0.998924,
+    "alpha": 0.07599,
+    "t_stat_alpha": 1.32334,
     "tracking_error": 0.170497,
     "info_ratio": 0.445906,
     "t_stat_ir": 1.331511,
@@ -169,17 +169,17 @@
     "months": 193,
     "cagr": 0.093326,
     "vol": 0.248806,
-    "sharpe": 0.411416,
-    "sortino": 0.673609,
+    "sharpe": 0.417643,
+    "sortino": 0.684879,
     "max_drawdown": -0.446439,
     "calmar": 0.209045,
     "best_month": 0.320438,
     "worst_month": -0.184644,
     "pct_positive_months": 0.523316,
-    "deflated_sharpe": 0.326175,
-    "beta": 0.969971,
-    "alpha": 0.100209,
-    "t_stat_alpha": 2.600857,
+    "deflated_sharpe": 0.335362,
+    "beta": 0.969861,
+    "alpha": 0.100256,
+    "t_stat_alpha": 2.60206,
     "tracking_error": 0.154233,
     "info_ratio": 0.649267,
     "t_stat_ir": 2.603823,
@@ -284,14 +284,14 @@
     "months": 96,
     "cagr": 0.039935,
     "vol": 0.176308,
-    "sharpe": 0.29044,
-    "sortino": 0.415601,
+    "sharpe": 0.299809,
+    "sortino": 0.429813,
     "max_drawdown": -0.320658,
     "calmar": 0.124542,
     "best_month": 0.129799,
     "worst_month": -0.14329,
     "pct_positive_months": 0.5625,
-    "deflated_sharpe": 0.789166
+    "deflated_sharpe": 0.796433
    },
    "out_of_sample": {
     "start": "2018-01-31",
@@ -299,14 +299,14 @@
     "months": 107,
     "cagr": -0.029528,
     "vol": 0.220264,
-    "sharpe": -0.15692,
-    "sortino": -0.229875,
+    "sharpe": -0.150316,
+    "sortino": -0.220565,
     "max_drawdown": -0.553413,
     "calmar": -0.053356,
     "best_month": 0.266236,
     "worst_month": -0.147235,
     "pct_positive_months": 0.476636,
-    "deflated_sharpe": 0.323375
+    "deflated_sharpe": 0.33021
    }
   }
  },
@@ -830,50 +830,50 @@
  "expected_return_7y": {
   "methods": {
    "capm": 0.078667,
-   "capm_local": 0.094561,
+   "capm_local": 0.093861,
    "dcf": null,
    "grinold_kroner": 0.169487,
    "yield": null,
-   "monte_carlo_median": 0.095341
+   "monte_carlo_median": 0.094641
   },
   "methods_local": {
-   "capm_local": 0.094561,
+   "capm_local": 0.093861,
    "capm_global": 0.078667,
    "grinold_kroner": 0.169487
   },
-  "consensus_usd": 0.094561,
-  "consensus_local": 0.094561,
+  "consensus_usd": 0.093861,
+  "consensus_local": 0.093861,
   "consensus_rule": "median of the USD estimates of CAPM local (via PPP), CAPM global, DCF implied return and Grinold-Kroner; the Monte Carlo is then run with its drift scaled to this consensus, so its median is not an independent vote",
   "fx_views": {
    "ppp": 0.0,
-   "uip": 9.6e-05,
+   "uip": 0.000768,
    "trend": -0.000973
   },
   "consensus_usd_by_fx_view": {
-   "ppp": 0.094561,
-   "uip": 0.094666,
-   "trend": 0.093495
+   "ppp": 0.093861,
+   "uip": 0.094701,
+   "trend": 0.092796
   },
   "range_5_95": [
-   -0.031963,
-   0.238656
+   -0.032583,
+   0.237864
   ],
   "monte_carlo": {
    "forward": {
     "annualised": {
-     "5": -0.031963,
-     "25": 0.041796,
-     "50": 0.095341,
-     "75": 0.151591,
-     "95": 0.238656
+     "5": -0.032583,
+     "25": 0.04113,
+     "50": 0.094641,
+     "75": 0.150854,
+     "95": 0.237864
     },
-    "prob_loss_5y": 0.1109,
+    "prob_loss_5y": 0.1122,
     "terminal_100k": {
-     "5": 79660.359782,
-     "25": 133192.061905,
-     "50": 189167.049454,
-     "75": 268588.073472,
-     "95": 447358.804067
+     "5": 79304.429116,
+     "25": 132596.946097,
+     "50": 188321.831655,
+     "75": 267387.994383,
+     "95": 445359.959
     }
    },
    "historical_median": 0.093499,
@@ -884,7 +884,7 @@
    "beta_global_raw": 0.464892,
    "beta_local": 0.997359,
    "beta_global": 0.641478,
-   "rf_local": 0.0419,
+   "rf_local": 0.0412,
    "crp": 0.0078
   },
   "dcf_detail": null,
@@ -907,7 +907,7 @@
   "assumption_values": {
    "mature_erp": 0.045,
    "crp": 0.0078,
-   "risk_free_local": 0.0419,
+   "risk_free_local": 0.0412,
    "risk_free_usd": 0.042,
    "inflation_local": 0.025,
    "inflation_usd": 0.025,
