@@ -1,60 +1,60 @@
 {
  "rank_test_composite_vs_oos_sharpe": {
-  "rho": -0.015327,
-  "p_value": 0.934777,
+  "rho": 0.00605,
+  "p_value": 0.974231,
   "n": 31,
-  "predictive": false
+  "predictive": true
  },
  "rank_test_is_sharpe_vs_oos_sharpe": {
-  "rho": 0.066129,
-  "p_value": 0.723753,
+  "rho": 0.074194,
+  "p_value": 0.691615,
   "n": 31,
   "predictive": true
  },
  "rank_test_composite_vs_oos_ir": {
-  "rho": -0.032469,
-  "p_value": 0.862338,
+  "rho": -0.019764,
+  "p_value": 0.915956,
   "n": 31,
   "predictive": false
  },
  "n_trials": 31,
  "benchmark_oos": {
   "id": "EFG_EEM_5050",
-  "sharpe": 0.27306,
-  "cagr": 0.058223,
-  "max_drawdown": -0.329768
+  "sharpe": 0.249083,
+  "cagr": 0.054189,
+  "max_drawdown": -0.329769
  },
  "faded_leaders": [
   {
    "ticker": "BIDU",
    "insample_rank": 26,
-   "sharpe_is": 0.733959,
-   "sharpe_oos": -0.108873,
-   "ir_oos": -0.235233,
-   "maxdd_oos": -0.730473
+   "sharpe_is": 0.73396,
+   "sharpe_oos": -0.14625,
+   "ir_oos": -0.268206,
+   "maxdd_oos": -0.772314
   },
   {
    "ticker": "VALE3.SA",
    "insample_rank": 29,
    "sharpe_is": 0.074259,
-   "sharpe_oos": 0.299259,
-   "ir_oos": 0.205497,
+   "sharpe_oos": 0.264072,
+   "ir_oos": 0.177717,
    "maxdd_oos": -0.450098
   },
   {
    "ticker": "PETR4.SA",
    "insample_rank": 30,
    "sharpe_is": -0.017778,
-   "sharpe_oos": 0.695507,
-   "ir_oos": 0.632524,
-   "maxdd_oos": -0.64093
+   "sharpe_oos": 0.624646,
+   "ir_oos": 0.569684,
+   "maxdd_oos": -0.640929
   },
   {
    "ticker": "TEVA.TA",
    "insample_rank": 31,
    "sharpe_is": -0.251689,
-   "sharpe_oos": 0.361749,
-   "ir_oos": 0.275018,
+   "sharpe_oos": 0.347643,
+   "ir_oos": 0.269554,
    "maxdd_oos": -0.7143
   }
  ],
@@ -62,42 +62,42 @@
   {
    "ticker": "ASML.AS",
    "insample_rank": 24,
-   "sharpe_oos": 0.838898,
-   "ir_oos": 0.955843,
-   "t_ir_oos": 2.840854,
-   "deflated_sharpe_oos": 0.655408
-  },
-  {
-   "ticker": "PETR4.SA",
-   "insample_rank": 30,
-   "sharpe_oos": 0.695507,
-   "ir_oos": 0.632524,
-   "t_ir_oos": 1.87992,
-   "deflated_sharpe_oos": 0.488605
+   "sharpe_oos": 0.772946,
+   "ir_oos": 0.882023,
+   "t_ir_oos": 2.633789,
+   "deflated_sharpe_oos": 0.584359
   },
   {
    "ticker": "DOL.TO",
    "insample_rank": 9,
-   "sharpe_oos": 0.615284,
-   "ir_oos": 0.448561,
-   "t_ir_oos": 1.333164,
-   "deflated_sharpe_oos": 0.396545
+   "sharpe_oos": 0.631963,
+   "ir_oos": 0.47994,
+   "t_ir_oos": 1.433138,
+   "deflated_sharpe_oos": 0.418904
+  },
+  {
+   "ticker": "PETR4.SA",
+   "insample_rank": 30,
+   "sharpe_oos": 0.624646,
+   "ir_oos": 0.569684,
+   "t_ir_oos": 1.701121,
+   "deflated_sharpe_oos": 0.411375
   },
   {
    "ticker": "9983.T",
    "insample_rank": 23,
-   "sharpe_oos": 0.579093,
-   "ir_oos": 0.479758,
-   "t_ir_oos": 1.425886,
-   "deflated_sharpe_oos": 0.352263
+   "sharpe_oos": 0.614693,
+   "ir_oos": 0.530426,
+   "t_ir_oos": 1.583894,
+   "deflated_sharpe_oos": 0.396163
   },
   {
-   "ticker": "MELI",
-   "insample_rank": 20,
-   "sharpe_oos": 0.569518,
-   "ir_oos": 0.529153,
-   "t_ir_oos": 1.572691,
-   "deflated_sharpe_oos": 0.335895
+   "ticker": "ICICIBANK.NS",
+   "insample_rank": 17,
+   "sharpe_oos": 0.583085,
+   "ir_oos": 0.472144,
+   "t_ir_oos": 1.409858,
+   "deflated_sharpe_oos": 0.370801
   }
  ],
  "window": {
@@ -107,7 +107,7 @@
   ],
   "out_of_sample": [
    "2018-01-01",
-   "2026-10-31"
+   "2026-11-30"
   ]
  },
  "command": "python -m research.candidates.intl_growth --all --write"

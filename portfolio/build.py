@@ -55,7 +55,7 @@ MEMO = ROOT / "research" / "candidates" / "memos" / "portfolio.md"
 
 IN_SAMPLE_END = "2017-12-31"
 OOS_START = "2018-01-01"
-BACKTEST_END = "2026-10-31"          # last complete month in the data
+BACKTEST_END = "2026-11-30"          # last complete month in the data (Dec 11 2026 refresh)
 
 # ----------------------------------------------------------------------------- the positions
 # (ticker, sleeve, non-US share per method.md s3, kind, one-way cost bp)
@@ -105,9 +105,9 @@ NOTES = [
     "Walk-forward weights at rebalance day t use daily returns up to t-1 only.",
     "Daily data are aligned on US trading days (AGG or BIL trades) with forward-fill of at most 5 days, "
     "so Taiwan, India and Canada holidays carry the last close; monthly results use month ends.",
-    "NVDA, 2330.TW, SPY, ACWI and META prices in data/research/prices.csv end on 2026-10-23; the last "
-    "week of October 2026 is carried flat for them (forward-fill, at most 5 days) and their order-list "
-    "price is the 2026-10-23 close.",
+    "Data refreshed 2026-12-11: prices in data/research/prices.csv run to 2026-12-09 (US), 2026-12-10 "
+    "(Toronto) and 2026-12-11 (Taipei); the backtest ends at the last full month, 2026-11-30, and the "
+    "order-list prices are the latest closes.",
     "Every pick is held: stocks 3-10%, funds 1-15%, other 1-10% (the 1% floor for funds and other assets "
     "is this builder's reading of 'every pick held'; method.md fixes only the 3% stock minimum).",
     "The headline walk-forward starts at the first quarter after all 12 picks have 126 common trading "
@@ -573,8 +573,18 @@ def consensus(d, tick):
     return np.array([d.cands[t]["expected_return_7y"]["consensus_usd"] for t in tick], float)
 
 
-def ex_ante_weights(d, positions, st, rule=True, neutral=None):
-    """Max Sharpe with mu = consensus_usd (forward), LW covariance from the last lookback of daily data."""
+# Order-list weights John approved on 2026-11-07 (reports/final/order_list.csv in PR #3). On 2026-12-11
+# he asked to keep the positions as they are, so a refresh holds these weights and reports the
+# optimizer's new suggestion beside them (`ex_ante.optimizer`). `--reoptimize` uses the optimizer instead.
+HELD_WEIGHTS = {"AVGO": 0.03, "NVDA": 0.0655, "AMZN": 0.0545, "2330.TW": 0.10, "BAJFINANCE.NS": 0.10,
+                "CSU.TO": 0.10, "PYEMX": 0.15, "CEMB": 0.15, "EMB": 0.14, "HYEM": 0.01, "IAU": 0.09, "SLV": 0.01}
+
+
+def ex_ante_weights(d, positions, st, rule=True, neutral=None, fixed=None):
+    """Max Sharpe with mu = consensus_usd (forward), LW covariance from the last lookback of daily data.
+
+    With `fixed` (ticker -> weight), those weights are used and the optimizer's weights are reported
+    under "optimizer" for comparison."""
     tick = [p["ticker"] for p in positions]
     win = d.daily[tick].iloc[-st.lookback_days:].dropna()
     rfw = d.rf.reindex(win.index).fillna(0.0)
@@ -583,7 +593,13 @@ def ex_ante_weights(d, positions, st, rule=True, neutral=None):
     mu = consensus(d, tick) - rf_fwd
     c = make_constraints(positions, st, rule=rule, neutral=neutral)
     w = O.max_sharpe_constrained(mu, cov, c)
-    return w, {"rf_forward": rf_fwd, "rf_source": f"yields.csv US_3M {d.yields['US_3M'].dropna().index[-1].date()}",
+    opt = None
+    if fixed is not None:
+        opt = {"weights": {t: float(x) for t, x in zip(tick, w)}, "expected_return": float(w @ (mu + rf_fwd)),
+               "vol": float(np.sqrt(w @ cov @ w)), "sharpe": float((w @ mu) / np.sqrt(w @ cov @ w))}
+        w = np.array([fixed[t] for t in tick], float)
+    return w, {"weights_source": "held (HELD_WEIGHTS, approved 2026-11-07)" if fixed is not None else "optimizer",
+               "optimizer": opt, "rf_forward": rf_fwd, "rf_source": f"yields.csv US_3M {d.yields['US_3M'].dropna().index[-1].date()}",
                "cov_window": [str(win.index[0].date()), str(win.index[-1].date())],
                "expected_return": float(w @ (mu + rf_fwd)), "vol": float(np.sqrt(w @ cov @ w)),
                "sharpe": float((w @ mu) / np.sqrt(w @ cov @ w)), "binding": O.binding(w, c),
@@ -877,7 +893,7 @@ def headline(d, st, positions=None):
     return run
 
 
-def full_run(st, write=True, verbose=True):
+def full_run(st, write=True, verbose=True, hold=True):
     t0 = time.time()
     log = (lambda *a: print(*a, flush=True)) if verbose else (lambda *a: None)
     d = load_data()
@@ -914,7 +930,7 @@ def full_run(st, write=True, verbose=True):
     bench = guide_full.reindex(comp_index)
 
     # ex-ante weights (order list) and the implementable put hedge ratio at 1 XSP contract
-    w_ex, ex_info = ex_ante_weights(d, picks, st_rule)
+    w_ex, ex_info = ex_ante_weights(d, picks, st_rule, fixed=HELD_WEIGHTS if hold else None)
     eq_mask = np.array([p["sleeve"] in ("us_equity", "intl_equity") for p in picks])
     h_contract = float(d.overlay["hedge_ratio"].iloc[-1] * 55_000 / (w_ex[eq_mask].sum() * st.capital))
     runs["optimized_overlay_1contract"] = with_overlay(runs["optimized"], d, h_contract, "optimized_overlay_1contract")
@@ -1066,7 +1082,7 @@ def full_run(st, write=True, verbose=True):
         nu = sum(r["invested_usd"] * r["non_us_share"] for r in rows) / st.capital   # cash counts as US
         return {"invested_usd": inv, "cash_left_usd": st.capital - inv, "non_us_share_after_rounding": nu,
                 "note": "whole shares for exchange-listed positions (fractional for the open-end fund PYEMX); "
-                        "CSU.TO trades near USD 2,500 a share, so its 10% slot buys 3 shares; leftover cash "
+                        "CSU.TO trades near USD 2,100 a share (Dec 2026), so its 10% slot buys 4 shares; leftover cash "
                         "sits in BIL or the brokerage sweep and counts as US/neutral"}
     positions_summary = {"optimized_ex_ante": cash_summary(positions),
                          "guideline_feasible": cash_summary(positions_gf)}
@@ -1193,10 +1209,12 @@ def main(argv=None):
     ap.add_argument("--lookback-years", type=int, choices=[3, 5], default=3)
     ap.add_argument("--no-rule", action="store_true", help="headline without the 70%% non-US floor")
     ap.add_argument("--overlay", action="store_true", help="headline with the protective-put overlay")
+    ap.add_argument("--reoptimize", action="store_true",
+                    help="order list from the optimizer instead of the held weights (HELD_WEIGHTS)")
     a = ap.parse_args(argv)
     st = Settings(rebalance=a.rebalance, lookback_years=a.lookback_years, rule=not a.no_rule, overlay=a.overlay)
     if a.write:
-        res = full_run(st, write=True)
+        res = full_run(st, write=True, hold=not a.reoptimize)
         print_table(res)
         return
     d = load_data()

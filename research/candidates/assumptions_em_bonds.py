@@ -43,7 +43,7 @@ CROSSCHECK_COUNTRIES = ["MX", "BR", "ZA", "ID", "IN", "PL", "HU", "CZ", "CL", "C
 DURATION_JUDGEMENT = {
     "PCY": (7.5, "judgement: equal-weight sovereign index with longer maturities than EMB "
                  "(shortlist.md); no duration retrieved"),
-    "HYEM": (4.6, "judgement: set equal to EMHY's 4.66y (iShares 2026-11-05), the closest peer"),
+    "HYEM": (4.6, "judgement: set equal to EMHY's 4.59y (iShares 2026-12-09; 4.66y on 2026-11-05), the closest peer"),
     "TGEIX": (6.4, "judgement: set equal to EMB's 6.38y (benchmark EMBI GD); not retrieved"),
     "PYEMX": (6.4, "judgement: set equal to EMB's 6.38y (benchmark EMBI GD); not retrieved"),
 }

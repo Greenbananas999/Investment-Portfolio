@@ -15,44 +15,44 @@ carry (US Treasury yield plus the EM sovereign spread), spread changes (risk app
 | | In-sample 2010-17 | Out of sample 2018-26 |
 |---|---|---|
 | CAGR | 7.0% | 3.0% |
-| Volatility | 7.1% | 10.6% |
-| Sharpe (vs BIL) | 0.98 | 0.10 |
-| IR vs EMB (t) | 0.20 (0.6) | 0.29 (0.9) |
-| IR vs EMB / EMLC | 0.20 / 0.70 | 0.29 / 0.37 |
-| Alpha (t) | 0.7% (0.9) | 0.8% (0.9) |
+| Volatility | 7.1% | 10.5% |
+| Sharpe (vs BIL) | 0.98 | 0.09 |
+| IR vs EMB (t) | 0.20 (0.6) | 0.31 (0.9) |
+| IR vs EMB / EMLC | 0.20 / 0.70 | 0.31 / 0.38 |
+| Alpha (t) | 0.7% (0.9) | 0.9% (0.9) |
 | Max drawdown | -12.1% | -27.8% |
-| Deflated Sharpe (N=20) | 0.77 | 0.06 |
-| Months | 96 | 106 |
+| Deflated Sharpe (N=20) | 0.77 | 0.05 |
+| Months | 96 | 107 |
 
 ## Fundamentals (top countries)
 
 | Country | 10y | 3m | CPI | Real 10y | S&P / Moody's |
 |---|---|---|---|---|---|
 | SA | n/a | n/a | n/a | n/a | A+ / Aa3 |
-| MX | 9.2% | 6.8% | 3.8% | 5.4% | BBB / Baa3 |
+| MX | 9.3% | 6.6% | 3.8% | 5.5% | BBB / Baa3 |
 | TR | 35.8% | n/a | 30.9% | 4.9% | BB- / Ba3 |
-| ID | 7.0% | 5.5% | 3.3% | 3.7% | BBB / Baa2 |
+| ID | 7.0% | 5.5% | 3.0% | 4.0% | BBB / Baa2 |
 | BR | n/a | n/a | 4.6% | n/a | BB / Ba1 |
-| PL | 6.3% | 3.9% | 2.4% | 3.9% | A- / A2 |
+| PL | 6.2% | 3.9% | 2.4% | 3.8% | A- / A2 |
 
 Debt/GDP and current account are not in the repo data and were not checked. Gulf and Asian issuers without OECD series show n/a. Full table: `research/candidates/memos/em_bonds_countries.md`.
 
 ## Forward view (7 years, USD)
 
-Yield 7.03% (em_bond_inputs.csv ytm; yfinance trailing distribution yield (not YTM)) minus fee 0.73% minus expected credit loss 0.90% (rating mix: judgement: active EMBI GD fund assumed close to EMB, slightly lower quality; recovery 49%); duration 6.4y (judgement: set equal to EMB's 6.38y (benchmark EMBI GD); not retrieved).
+Yield 7.08% (em_bond_inputs.csv ytm; Dec 11 2026 refresh from funds.csv (was 0.0703 on 2026-11-07). yfinance trailing distribution yield (not YTM)) minus fee 0.73% minus expected credit loss 0.90% (rating mix: judgement: active EMBI GD fund assumed close to EMB, slightly lower quality; recovery 49%); duration 6.4y (judgement: set equal to EMB's 6.38y (benchmark EMBI GD); not retrieved).
 
 | Scenario | Exit yield | Net USD a year |
 |---|---|---|
-| yields unchanged | 7.03% | 6.4% |
-| halfway to fair | 6.55% | 6.6% |
-| yields up 200bp | 9.03% | 5.6% |
-| yields down 200bp | 5.03% | 7.3% |
+| yields unchanged | 7.08% | 6.4% |
+| halfway to fair | 6.61% | 6.6% |
+| yields up 200bp | 9.08% | 5.6% |
+| yields down 200bp | 5.08% | 7.4% |
 
-Yield-based (halfway to fair) 6.6%; Monte Carlo median 6.7%; **consensus 6.6%**, 5-95% range -0.1% to 13.4%. The credit-loss, rating-mix and FX inputs are judgement. The yield is a 30-day SEC yield or a trailing distribution yield, already net of fund expenses, so the expense ratio is not subtracted again (fix after review, 2026-11-07).
+Yield-based (halfway to fair) 6.6%; Monte Carlo median 6.8%; **consensus 6.7%**, 5-95% range -0.1% to 13.3%. The credit-loss, rating-mix and FX inputs are judgement. The yield is a 30-day SEC yield or a trailing distribution yield, already net of fund expenses, so the expense ratio is not subtracted again (fix after review, 2026-11-07).
 
 ## Stress (USD total return; benchmark in brackets)
 
-gfc_2008: -13.2% (n/a); taper_2013: -12.1% (-11.2%); covid_2020: -16.4% (-16.0%); inflation_2022: -25.0% (-25.1%); strong-USD months average -3.5% (-4.0%).
+gfc_2008: -13.2% (n/a); taper_2013: -12.1% (-11.2%); covid_2020: -16.4% (-16.0%); inflation_2022: -25.0% (-25.1%); strong-USD months average -3.4% (-3.9%).
 
 ## Technicals
 
@@ -69,5 +69,5 @@ Rank 2 of 8. Highest OOS IR vs EMB (0.29, t 0.9), IR positive in 85% of OOS wind
 > **How to explain this pick**
 >
 > PYEMX is a US-dollar government emerging-market bond fund; from 2018 to Oct 2026 it returned 3.0% a year with a worst fall of -28%, versus 7.0% a year in 2010-2017.
-> It pays dollars, so its risk is credit (countries or companies not paying) and US interest rates, not currencies; its Sharpe ratio since 2018 is 0.10.
-> Our forward estimate for the next 7 years is about 6.6% a year in dollars (5-95% range -0% to 13%), built from today's yield less fees and expected defaults.
+> It pays dollars, so its risk is credit (countries or companies not paying) and US interest rates, not currencies; its Sharpe ratio since 2018 is 0.09.
+> Our forward estimate for the next 7 years is about 6.7% a year in dollars (5-95% range -0% to 13%), built from today's yield less fees and expected defaults.

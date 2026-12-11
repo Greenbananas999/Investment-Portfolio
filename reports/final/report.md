@@ -1,5 +1,7 @@
 # Global Portfolio Research: Final Report
 
+> **Refreshed 2026-12-11.** Data now runs to 9-11 Dec 2026 and the forward assumptions were updated; the 12 positions and weights are unchanged. The numbers in this report are from the 7 Nov run. Current figures and the position review are in [refresh_2026-12-11.md](refresh_2026-12-11.md) and `portfolio.json`.
+
 AFMBA622 Global Portfolio Research, UMass Boston. Written 2026-11-07 and reviewed line by line against the scorecard the same day. Market data run to 2026-11-06 (`reports/final/portfolio.json`, field `as_of`; a few tickers end on 2026-10-23, see Appendix C).
 
 ## How to read the source notes

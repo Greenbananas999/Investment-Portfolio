@@ -97,8 +97,9 @@ class MarketAssumptions:
     country_risk_premium: dict = field(default_factory=lambda: {
         "US": 0.0, "KR": 0.008, "TW": 0.008, "FR": 0.007, "TR": 0.045})
     # Short rates used as the local risk-free rate when no yield series exists.
+    # USD updated 2026-12-11: 3.9% -> 4.2% (TB3MS 2026-11 = 4.12%; Fed raised to 4.00-4.25% on 2026-12-09).
     risk_free: dict = field(default_factory=lambda: {
-        "USD": 0.039, "KRW": 0.025, "TWD": 0.018, "EUR": 0.021, "TRY": 0.36})
+        "USD": 0.042, "KRW": 0.025, "TWD": 0.018, "EUR": 0.021, "TRY": 0.36})
     # Long-run inflation expectations (used for FX via relative PPP and for G-K).
     inflation: dict = field(default_factory=lambda: {
         "USD": 0.025, "KRW": 0.020, "TWD": 0.017, "EUR": 0.020, "TRY": 0.25})
