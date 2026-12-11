@@ -1,42 +1,42 @@
 {
  "n_names": 46,
- "benchmark_oos_sharpe": 0.774561,
+ "benchmark_oos_sharpe": 0.731865,
  "rank_tests": {
   "composite_vs_oos_sharpe": {
-   "rho": 0.139292,
-   "p_value": 0.355882,
+   "rho": 0.168903,
+   "p_value": 0.261814,
    "n": 46,
    "predictive": false,
    "rho_positive": true,
    "label": "positive, not significant"
   },
   "composite_vs_oos_ir": {
-   "rho": 0.079578,
-   "p_value": 0.599092,
+   "rho": 0.086179,
+   "p_value": 0.569039,
    "n": 46,
    "predictive": false,
    "rho_positive": true,
    "label": "positive, not significant"
   },
   "is_sharpe_vs_oos_sharpe": {
-   "rho": 0.186679,
-   "p_value": 0.214152,
+   "rho": 0.216898,
+   "p_value": 0.147648,
    "n": 46,
    "predictive": false,
    "rho_positive": true,
    "label": "positive, not significant"
   },
   "fundamental_vs_oos_sharpe": {
-   "rho": 0.076287,
-   "p_value": 0.61433,
+   "rho": 0.105273,
+   "p_value": 0.486251,
    "n": 46,
    "predictive": false,
    "rho_positive": true,
    "label": "positive, not significant"
   }
  },
- "share_beating_ivw_sharpe_oos": 0.195652,
- "share_ir_positive_oos": 0.652174,
+ "share_beating_ivw_sharpe_oos": 0.26087,
+ "share_ir_positive_oos": 0.673913,
  "top8_by_composite": {
   "tickers": [
    "META",
@@ -48,12 +48,12 @@
    "LRCX",
    "ORLY"
   ],
-  "median_sharpe_oos": 0.544413,
+  "median_sharpe_oos": 0.551342,
   "share_ir_positive_oos": 0.75
  },
  "shortlist": {
-  "median_sharpe_oos": 0.57154,
-  "share_ir_positive_oos": 0.625
+  "median_sharpe_oos": 0.586334,
+  "share_ir_positive_oos": 0.75
  },
  "faded_leaders": {
   "tickers": [
@@ -64,11 +64,11 @@
    "AKAM",
    "EXPE"
   ],
-  "median_sharpe_oos": 0.136012,
-  "median_ir_oos": -0.325787,
+  "median_sharpe_oos": 0.117359,
+  "median_ir_oos": -0.3051,
   "share_ir_positive_oos": 0.166667
  },
- "all_median_sharpe_oos": 0.57154,
+ "all_median_sharpe_oos": 0.574146,
  "best10_oos": [
   {
    "ticker": "NVDA",
@@ -83,15 +83,15 @@
    "group": "shortlist"
   },
   {
-   "ticker": "APH",
+   "ticker": "PANW",
    "rank_oos": 3,
-   "rank_is": 32.0,
+   "rank_is": 19.0,
    "group": "other passer"
   },
   {
-   "ticker": "PANW",
+   "ticker": "APH",
    "rank_oos": 4,
-   "rank_is": 19.0,
+   "rank_is": 32.0,
    "group": "other passer"
   },
   {
@@ -101,9 +101,9 @@
    "group": "other passer"
   },
   {
-   "ticker": "LRCX",
+   "ticker": "ORLY",
    "rank_oos": 6,
-   "rank_is": 7.0,
+   "rank_is": 8.0,
    "group": "near miss (shortlist.md)"
   },
   {
@@ -113,16 +113,16 @@
    "group": "other passer"
   },
   {
-   "ticker": "ORLY",
-   "rank_oos": 8,
-   "rank_is": 8.0,
-   "group": "near miss (shortlist.md)"
-  },
-  {
    "ticker": "CTAS",
-   "rank_oos": 9,
+   "rank_oos": 8,
    "rank_is": 23.0,
    "group": "other passer"
+  },
+  {
+   "ticker": "LRCX",
+   "rank_oos": 9,
+   "rank_is": 7.0,
+   "group": "near miss (shortlist.md)"
   },
   {
    "ticker": "TSLA",
@@ -141,7 +141,7 @@
    "MNST",
    "ODFL"
   ],
-  "median_sharpe_oos": 0.591017
+  "median_sharpe_oos": 0.59424
  },
  "n_trials_deflated_sharpe": 46,
  "command": "python -m research.candidates.us_growth --control --write"

@@ -14,26 +14,26 @@ carry (US Treasury yield plus the EM sovereign spread), spread changes (risk app
 
 | | In-sample 2010-17 | Out of sample 2018-26 |
 |---|---|---|
-| CAGR | 7.6% | 2.6% |
+| CAGR | 7.6% | 2.4% |
 | Volatility | 8.0% | 11.4% |
-| Sharpe (vs BIL) | 0.95 | 0.07 |
-| IR vs EMB (t) | 0.27 (0.8) | 0.17 (0.5) |
-| IR vs EMB / EMLC | 0.27 / 0.81 | 0.17 / 0.29 |
-| Alpha (t) | 1.3% (0.8) | 0.6% (0.5) |
+| Sharpe (vs BIL) | 0.95 | 0.04 |
+| IR vs EMB (t) | 0.27 (0.8) | 0.12 (0.4) |
+| IR vs EMB / EMLC | 0.27 / 0.81 | 0.12 / 0.27 |
+| Alpha (t) | 1.3% (0.8) | 0.4% (0.4) |
 | Max drawdown | -11.1% | -27.5% |
-| Deflated Sharpe (N=20) | 0.75 | 0.05 |
-| Months | 96 | 106 |
+| Deflated Sharpe (N=20) | 0.75 | 0.04 |
+| Months | 96 | 107 |
 
 ## Fundamentals (top countries)
 
 | Country | 10y | 3m | CPI | Real 10y | S&P / Moody's |
 |---|---|---|---|---|---|
 | SA | n/a | n/a | n/a | n/a | A+ / Aa3 |
-| MX | 9.2% | 6.8% | 3.8% | 5.4% | BBB / Baa3 |
+| MX | 9.3% | 6.6% | 3.8% | 5.5% | BBB / Baa3 |
 | TR | 35.8% | n/a | 30.9% | 4.9% | BB- / Ba3 |
-| ID | 7.0% | 5.5% | 3.3% | 3.7% | BBB / Baa2 |
+| ID | 7.0% | 5.5% | 3.0% | 4.0% | BBB / Baa2 |
 | BR | n/a | n/a | 4.6% | n/a | BB / Ba1 |
-| PL | 6.3% | 3.9% | 2.4% | 3.9% | A- / A2 |
+| PL | 6.2% | 3.9% | 2.4% | 3.8% | A- / A2 |
 
 Debt/GDP and current account are not in the repo data and were not checked. Gulf and Asian issuers without OECD series show n/a. Full table: `research/candidates/memos/em_bonds_countries.md`.
 
@@ -44,15 +44,15 @@ Yield 6.52% (em_bond_inputs.csv ytm; yfinance trailing distribution yield (not Y
 | Scenario | Exit yield | Net USD a year |
 |---|---|---|
 | yields unchanged | 6.52% | 5.7% |
-| halfway to fair | 6.04% | 5.9% |
+| halfway to fair | 6.05% | 5.9% |
 | yields up 200bp | 8.52% | 4.9% |
 | yields down 200bp | 4.52% | 6.6% |
 
-Yield-based (halfway to fair) 5.9%; Monte Carlo median 5.9%; **consensus 5.9%**, 5-95% range -1.4% to 13.5%. The credit-loss, rating-mix and FX inputs are judgement. The yield is a 30-day SEC yield or a trailing distribution yield, already net of fund expenses, so the expense ratio is not subtracted again (fix after review, 2026-11-07).
+Yield-based (halfway to fair) 5.9%; Monte Carlo median 5.9%; **consensus 5.9%**, 5-95% range -1.5% to 13.6%. The credit-loss, rating-mix and FX inputs are judgement. The yield is a 30-day SEC yield or a trailing distribution yield, already net of fund expenses, so the expense ratio is not subtracted again (fix after review, 2026-11-07).
 
 ## Stress (USD total return; benchmark in brackets)
 
-gfc_2008: -9.6% (n/a); taper_2013: -10.5% (-11.2%); covid_2020: -20.4% (-16.0%); inflation_2022: -22.8% (-25.1%); strong-USD months average -3.9% (-4.0%).
+gfc_2008: -9.6% (n/a); taper_2013: -10.5% (-11.2%); covid_2020: -20.4% (-16.0%); inflation_2022: -22.8% (-25.1%); strong-USD months average -3.8% (-3.9%).
 
 ## Technicals
 
@@ -68,6 +68,6 @@ Rank 4 of 8. OOS IR vs EMB 0.17 (t 0.5) but the second-worst Covid fall (-20%) a
 
 > **How to explain this pick**
 >
-> TGEIX is a US-dollar government emerging-market bond fund; from 2018 to Oct 2026 it returned 2.6% a year with a worst fall of -28%, versus 7.6% a year in 2010-2017.
-> It pays dollars, so its risk is credit (countries or companies not paying) and US interest rates, not currencies; its Sharpe ratio since 2018 is 0.07.
+> TGEIX is a US-dollar government emerging-market bond fund; from 2018 to Oct 2026 it returned 2.4% a year with a worst fall of -28%, versus 7.6% a year in 2010-2017.
+> It pays dollars, so its risk is credit (countries or companies not paying) and US interest rates, not currencies; its Sharpe ratio since 2018 is 0.04.
 > Our forward estimate for the next 7 years is about 5.9% a year in dollars (5-95% range -1% to 14%), built from today's yield less fees and expected defaults.

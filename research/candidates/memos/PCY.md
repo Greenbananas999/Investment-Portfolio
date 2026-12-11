@@ -14,26 +14,26 @@ carry (US Treasury yield plus the EM sovereign spread), spread changes (risk app
 
 | | In-sample 2010-17 | Out of sample 2018-26 |
 |---|---|---|
-| CAGR | 7.2% | 1.4% |
-| Volatility | 8.1% | 13.8% |
-| Sharpe (vs BIL) | 0.89 | -0.01 |
+| CAGR | 7.2% | 1.3% |
+| Volatility | 8.1% | 13.7% |
+| Sharpe (vs BIL) | 0.89 | -0.02 |
 | IR vs EMB (t) | 0.38 (1.1) | -0.09 (-0.3) |
-| IR vs EMB / EMLC | 0.38 / 0.68 | -0.09 / 0.11 |
-| Alpha (t) | -0.1% (-0.2) | -0.4% (-0.5) |
+| IR vs EMB / EMLC | 0.38 / 0.68 | -0.09 / 0.12 |
+| Alpha (t) | -0.1% (-0.2) | -0.3% (-0.4) |
 | Max drawdown | -13.8% | -35.7% |
-| Deflated Sharpe (N=20) | 0.70 | 0.03 |
-| Months | 96 | 106 |
+| Deflated Sharpe (N=20) | 0.70 | 0.02 |
+| Months | 96 | 107 |
 
 ## Fundamentals (top countries)
 
 | Country | 10y | 3m | CPI | Real 10y | S&P / Moody's |
 |---|---|---|---|---|---|
 | SA | n/a | n/a | n/a | n/a | A+ / Aa3 |
-| MX | 9.2% | 6.8% | 3.8% | 5.4% | BBB / Baa3 |
+| MX | 9.3% | 6.6% | 3.8% | 5.5% | BBB / Baa3 |
 | TR | 35.8% | n/a | 30.9% | 4.9% | BB- / Ba3 |
-| ID | 7.0% | 5.5% | 3.3% | 3.7% | BBB / Baa2 |
+| ID | 7.0% | 5.5% | 3.0% | 4.0% | BBB / Baa2 |
 | BR | n/a | n/a | 4.6% | n/a | BB / Ba1 |
-| PL | 6.3% | 3.9% | 2.4% | 3.9% | A- / A2 |
+| PL | 6.2% | 3.9% | 2.4% | 3.8% | A- / A2 |
 
 Debt/GDP and current account are not in the repo data and were not checked. Gulf and Asian issuers without OECD series show n/a. Full table: `research/candidates/memos/em_bonds_countries.md`.
 
@@ -44,7 +44,7 @@ Yield 6.24% (em_bond_inputs.csv ytm; yfinance trailing yield (issuer page unread
 | Scenario | Exit yield | Net USD a year |
 |---|---|---|
 | yields unchanged | 6.24% | 5.3% |
-| halfway to fair | 5.76% | 5.6% |
+| halfway to fair | 5.77% | 5.6% |
 | yields up 200bp | 8.24% | 4.2% |
 | yields down 200bp | 4.24% | 6.7% |
 
@@ -52,7 +52,7 @@ Yield-based (halfway to fair) 5.6%; Monte Carlo median 5.8%; **consensus 5.7%**,
 
 ## Stress (USD total return; benchmark in brackets)
 
-gfc_2008: -14.2% (n/a); taper_2013: -13.8% (-11.2%); covid_2020: -19.1% (-16.0%); inflation_2022: -32.5% (-25.1%); strong-USD months average -4.4% (-4.0%).
+gfc_2008: -14.2% (n/a); taper_2013: -13.8% (-11.2%); covid_2020: -19.1% (-16.0%); inflation_2022: -32.5% (-25.1%); strong-USD months average -4.3% (-3.9%).
 
 ## Technicals
 
@@ -68,6 +68,6 @@ Rank 6 of 8. Drop under method.md section 8 rule 2: OOS Sharpe (-0.01) below EMB
 
 > **How to explain this pick**
 >
-> PCY is a US-dollar government emerging-market bond fund; from 2018 to Oct 2026 it returned 1.4% a year with a worst fall of -36%, versus 7.2% a year in 2010-2017.
-> It pays dollars, so its risk is credit (countries or companies not paying) and US interest rates, not currencies; its Sharpe ratio since 2018 is -0.01.
+> PCY is a US-dollar government emerging-market bond fund; from 2018 to Oct 2026 it returned 1.3% a year with a worst fall of -36%, versus 7.2% a year in 2010-2017.
+> It pays dollars, so its risk is credit (countries or companies not paying) and US interest rates, not currencies; its Sharpe ratio since 2018 is -0.02.
 > Our forward estimate for the next 7 years is about 5.7% a year in dollars (5-95% range -3% to 14%), built from today's yield less fees and expected defaults.

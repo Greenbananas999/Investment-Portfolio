@@ -41,12 +41,12 @@ EXTRA_COUNTRY_RISK_PREMIUM = {
 }
 
 EXTRA_RISK_FREE = {
-    "DKK": 0.0259,  # [O] DK_3M, 2026-10 = 2.59%
-    "AUD": 0.0480,  # [O] AU_3M, 2026-10 = 4.80%
-    "HKD": 0.0394,  # no HKD series on disk: US_3M (TB3MS) 2026-09 = 3.94% under the USD peg (CIP)
-    "INR": 0.0561,  # [O] IN_3M, 2026-10 = 5.61%
-    "CAD": 0.0245,  # [O] CA_3M, 2026-10 = 2.4475%
-    "CNY": 0.0151,  # [O] CN_3M, 2026-09 = 1.51%
+    "DKK": 0.0270,  # [O] DK_3M, 2026-11 = 2.70% (was 2.59%, 2026-10)
+    "AUD": 0.0493,  # [O] AU_3M, 2026-11 = 4.93% (was 4.80%, 2026-10)
+    "HKD": 0.0419,  # no HKD series on disk: US_3M (TB3MS) 2026-11 = 4.19% under the USD peg (CIP)
+    "INR": 0.0588,  # [O] IN_3M, 2026-11 = 5.88% (was 5.61%, 2026-10)
+    "CAD": 0.0263,  # [O] CA_3M, 2026-11 = 2.63% (was 2.4475%, 2026-10)
+    "CNY": 0.0150,  # [O] CN_3M, 2026-10 = 1.50%
 }
 
 EXTRA_INFLATION = {   # long-run (7-10y) expected CPI inflation
